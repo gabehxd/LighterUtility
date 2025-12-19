@@ -1,0 +1,6 @@
+name: LighterUtility
+version: '1.0.0'
+main: me.gabehxd.lighterutility.LighterUtility
+api-version: '1.21'
+website: https://modrinth.com/project/CWpkQLSi
+load: STARTUP

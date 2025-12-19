@@ -1,0 +1,8 @@
+#Wether we should prevent mobs and players from ruining farmland.
+preventTrample: true
+#The new maximum XP Level allowed for anvil repairs. Set to -1 to disable.
+maxRepairCost: 60
+#Prevent Enderman from moving blocks without changing the mobGriefing gamerule.
+preventEndermanGrief: true
+
+#Issues and feature requests can be made on GitHub https://github.com/gabehxd/LighterUtility/issues
